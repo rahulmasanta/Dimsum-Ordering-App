@@ -14,7 +14,7 @@ st.title("🍜 Dimsum Menu & Ordering ")
 col1, col2, col3, col4, col5 = st.columns(5)
 
 col1.write("Steamed Dumplings")
-col1.image("artifacts/images/Steamed Dumplings.jpg")
+col1.image("artifacts/images/Steamed dumplings.jpg")
 col1.write("**₹120**")
 
 col2.write("Fried Wontons")
@@ -22,15 +22,15 @@ col2.image("artifacts/images/Fried Wontons.jpg")
 col2.write("**₹100**")
 
 col3.write("Bao Buns")
-col3.image("artifacts/images/Bao Buns.jpg")
+col3.image("artifacts/images/Bao buns.jpg")
 col3.write("**₹150**")
 
 col4.write("Spring Rolls")
-col4.image("artifacts/images/Spring Rolls.jpg")
+col4.image("artifacts/images/Spring rolls.jpg")
 col4.write("**₹90**")
 
 col5.write("Siu Mai")
-col5.image("artifacts/images/Siu Mai.jpg")
+col5.image("artifacts/images/Siu mai.jpg")
 col5.write("**₹130**")
 
 # Menu data
